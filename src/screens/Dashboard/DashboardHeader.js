@@ -1,12 +1,6 @@
-/**
- * DashboardHeader
- *
- * Simple greeting header. No user profile/auth backend exists yet, so
- * this no longer shows a fake name or a fake notification count —
- * just a static greeting and a decorative (non-functional) bell icon.
- */
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
+import WelcomeBell from './WelcomeBell';
 import colors from '../../constants/colors';
 import { fontSize, fontWeight } from '../../constants/appConstants';
 
@@ -18,9 +12,9 @@ const DashboardHeader = () => {
         <Text style={styles.title}>Mr Akash Ji</Text>
       </View>
 
-      <View style={styles.bellButton}>
+      <WelcomeBell style={styles.bellButton}>
         <Text style={styles.bellIcon}>🔔</Text>
-      </View>
+      </WelcomeBell>
     </View>
   );
 };

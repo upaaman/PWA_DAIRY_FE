@@ -4,7 +4,7 @@ import PlaceholderScreen from '../../components/PlaceholderScreen';
 const ProfileScreen = () => (
   <PlaceholderScreen
     title="Profile"
-    description="User profile details will go here."
+    description="Version 2.2"
   />
 );
 
